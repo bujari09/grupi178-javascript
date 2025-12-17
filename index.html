@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+   <script>
+    // console.log("Hello, World!");
+    //Variablat 
+    // let emri = "Bujar"; 
+    // let mosha = 25;
+    // console.log("Emri im eshte" + " " + emri + " dhe mosha ime eshte "+ mosha);
+    let hobi; 
+    // console.log(hobi);  //undefined
+    //  console.log(emri + " " + mosha);
+
+    // let paga = 500; //number
+    // let bonusi = "200"; //string
+    // console.log(paga + bonusi); 
+
+    let isstudent = true; //boolean
+    // let emrifistek = "Fistek";
+    // let moshaf = 25584934903;
+     //typeof (tregon llojin e te dhenave)
+    //  console.log(typeof(emri));
+    // console.log(typeof(mosha));
+    // console.log(typeof(isstudent));
+    // console.log(typeof(pi));
+
+    // Operatoret Aritmetik 
+    // let numri1 = 10;
+    // let numri2 = 3;
+     
+    // let shuma = numri1 + numri2;
+    // let zbritja = numri1 - numri2;  
+    // let shumezimi = numri1 * numri2;
+    // let pjestimi = numri1 / numri2; 
+    // console.log(shuma);  
+    // console.log(zbritja);
+    // console.log(shumezimi);
+    // console.log(pjestimi);
+
+    // Operatoret Logjik
+    // && (dhe), || (ose), ! (jo)  
+    // let a = true;
+    // let b = false;
+
+    // let c = true;
+    // console.log(a && b); //false 
+    // console.log(a || b); //true
+    // console.log(!c); //false
+    // console.log(a && b || c); //true
+        //Kushtezimet if/else
+
+    //     let piket = prompt("Shkruani piket tuaja:");
+    // if (piket >=50) {
+    //     console.log("Kalove me sukses");
+    // } else {
+    //     console.log(" Nuk keni kaluar");
+    // }
+
+    // let pagaMuajore = prompt("Shkruani pagen tuaj mujore:") ;
+    // if (pagaMuajore >= 500) {
+    //    document.write("Mbi pagen minimale");
+        
+    // } else {
+    //      document.write("Nen pagen minimale");
+    // }
+
+    // let akademia = prompt("Shkruani emrin e akademise:");
+    // let moduli = prompt("Shkruani emrin e modulit:");
+    // document.write("Ju jeni regjistruar ne akademine " + akademia + " ne modulin " + moduli);
+   
+
+     //Detyre 
+     // 0-30 = Nota 1
+     // 31-50 = Nota 2
+    // 51-70 = Nota 3
+    // 71-90 = Nota 4
+    // 91-100 = Nota 5
+
+    // let nota = prompt("Shkruani noten tuaj:");
+    // if (nota >=0 && nota <=30) {        
+    //     document.write("Nota juaj eshte 1");
+    // } else if (nota >=31 && nota <=50) {
+    //     document.write("Nota juaj eshte 2");
+    // } else {
+        
+    // }
+
+//     Shkruani kodin ashtu që të:
+// Pyesni përdoruesin se sa kilogram molla dëshiron të blejë?
+// Nëse dëshiron të blejë më shumë se 3 kg, t’i ofrohet një zbritje prej 10% (supozojmë se 1 kg kushton 0.80 euro).
+// Cmimi pas zbritjes t’i shfaqet në konsollë.
+
+    // let kgMolla = prompt("Sa kilogram molla deshironi te blini?");
+    // let cmimiPerKg = 0.80;
+    // let zbritja = cmimiPerKg * 0.10;
+    // cmimiTotal = 0;
+    // if (kgMolla > 3) {
+    //     let cmimiTotal = (cmimiPerKg - zbritja) * kgMolla;
+    //     document.write("Cmimi total me zbritje eshte: " + cmimiTotal + " euro");
+    // } else {
+    //     let cmimiTotal = cmimiPerKg * kgMolla;
+    //     document.write("Cmimi total eshte: " + cmimiTotal + " euro");
+    // }
+
+    // Shkruani një aplikacion të thjeshtë kalkulues. 
+    // Mundësoni që përdoruesi të shkruajë dy numra dhe 
+    // një nga operatorët "+", "-", "*", "/". Nëse përdoruesi 
+    // shkruan numër, le të shfaqet rezultati pas kalkulimit. 
+    // Nëse përdoruesi nuk shkruan numër, le të shfaqet mesazhi se 
+    // ka ndodhur një gabim! 
+     
+    // let numri1 = Number(prompt("Shkruani numrin e pare:"));
+    // let numri2 = Number(prompt("Shkruani numrin e dyte:"));
+    // let operatori = prompt("Shkruani operatorin (+, -, *, /):");
+    // let rezultati;  
+    // if (!isNaN(numri1) && !isNaN(numri2)) {
+    //     if (operatori === "+") {
+    //         rezultati = numri1 + numri2;
+    //     } else if (operatori === "-") {
+    //         rezultati = numri1 - numri2;
+    //     } else if (operatori === "*") {
+    //         rezultati = numri1 * numri2;
+    //     } else if (operatori === "/") {
+    //         rezultati = numri1 / numri2;
+    //     } else {
+    //         document.write("Operator i pavlefshëm!");
+    //     }
+    //     document.write("Rezultati është: " + rezultati);
+    // } else {
+    //     document.write("Ka ndodhur një gabim! Ju lutem shkruani numra të vlefshëm.");
+    // }
+
+    //SWITCH CASE
+    //   let dita = 2;
+    // switch (dita) {
+    //     case 1:
+    //         console.log(" E hene");
+    //         break;
+    //     case 2:
+    //      console.log(" E marte");
+    //         break; 
+    //     default:
+    //         console.log(" Dite tjeter");
+    // } 
+
+        // FUNKSIONET
+        // function mireseerdhe(){
+        //     document.write("Mirësevini në kursin e JavaScript!");
+        // }
+        // mireseerdhe();
+
+        // function mbledhja(numri1, numri2){
+        //     document.write("Shuma e dy numrave eshte: " +  (numri1 + numri2));
+        // }
+
+        // mbledhja(7, 5) //funksion me parametra
+
+        //Funksionet me return (kthim vlerash)
+        // function shumezimi(numri1, numri2){
+        //     return numri1 * numri2;
+        // }
+       
+        // function pjestimi(numri1, numri2){
+        //     return numri1 / numri2;
+        // }
+        // console.log(shumezimi(4, 6));
+        // console.log(pjestimi(20, 4));
+
+        //Vargjet (Arrays)
+        // let frutat = ["Molle", "Banane", "Portokall", "Dardhe"];
+        // let students = ["Ledri", "Lis", "Arb", "Tiara", "Uliks", "Orges", "Jordi", "Yllka"];
+        // console.log(students[0]);
+        // console.log(students.length); //gjatesia e vargut
+
+//             Keni një array years që përmban numrat ose vitet: 1990, 1967, 2000
+// Le të krijohet një funksion calcAge i cili pranon një parameter brenda tij që mund të emërtohet birthYear.
+// Të krijohet logjika që funksioni të kthejë “return” vlerën :
+// “viti i tanishëm - birthYear”
+// Pastaj të krijohen 3 variabla: age1, age2, age3
+// Brenda këtyre variablave të thirret funksioni calcAge me parametër duke u bazuar në elementet e array. p.sh calcAge(years[0]) 
+
+        // let vitet = [1990, 1991, 1992, 1993, 1994, 1995];
+        // function calcAge(birthYear){
+        //     return 2025 - birthYear;
+        // }
+        // let age1 = calcAge(vitet[0]);
+        // console.log(age1);
+        //Ndryshimi i nje elementi te vargut
+        // let fruits = ["Apple", "Banana", "Orange"];
+        // fruits[1] = "Pear"
+        // fruits.push("Grapes");  //shton nje element ne fund te vargut
+        // fruits.pop(); //heq elementin e fundit te vargut
+        // console.log(fruits);
+        
+        // const jcoders = "Akademia JCoders";
+        // let rezultati = jcoders.toLowerCase();
+        // console.log(rezultati);
+
+        // const pricegbp = "100£";
+        // const priceusd = pricegbp.replace("£", "$");
+        // console.log(priceusd);
+
+        //Loops (Unazat)
+        // for (let i = 1; i <= 10; i++){
+        //     if (i === 5){
+        //         break; 
+        //     }
+        //     console.log("numri eshte " + i);
+        // }
+
+        //while loop
+
+        // let i = 0;
+        // while (i < 5){
+        //     alert("Numri eshte: " + i);
+        //     i++;
+        // }
+            //infinite loop (mos e perdorni)
+        // for (let i = 0; i<100; i+10){
+        //     console.log("Numri eshte: " + i);
+        // }
+        //Objektet
+        // let person = {
+        //     name : "Bujar",
+        //     age : 25,
+        //     hobi: "curling"
+        // };
+        // console.log(person);
+        // console.log(person.name);
+        // delete person.hobi;
+        // console.log(person.hobi);
+        // console.log("hobi" in person); 
+
+        //DOM (Document Object Model)
+        document.body.style.backgroundColor = "lightblue";
+   </script>
+</body>
+</html>
